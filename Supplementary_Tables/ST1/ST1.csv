@@ -1,0 +1,26 @@
+CPT Code,Group Name,Group Number,Description
+21320,Nasal Fracture Repair,1,Closed treatment of nasal fracture with manipulation and stabilization
+21501,Neck Abscess Drainage,2,"Incision and drainage, deep neck abscess or hematoma"
+41010,Frenulectomy,3,"Frenulectomy (incision of lingual frenum, tongue-tie release)"
+31500,Intubation,4,"Endotracheal intubation, emergency airway placement"
+31525,Direct Laryngoscopy/Bronchoscopy,5,"Direct laryngoscopy, diagnostic (excluding newborn)"
+31541,Direct Laryngoscopy/Bronchoscopy,5,Operative direct laryngoscopy with excision of tumor and/or operating microscope
+31622,Direct Laryngoscopy/Bronchoscopy,5,Diagnostic bronchoscopy with cell washing
+31630,Foreign Body Removal,6,Bronchoscopy with tracheal/bronchial dilation or fracture reduction
+43215,Foreign Body Removal,6,Flexible esophagoscopy with removal of foreign body
+31601,Tracheostomy,7,"Tracheostomy, planned (younger than 2 years)"
+31613,Tracheostomy,7,"Tracheostoma revision, simple"
+31615,Tracheostomy,7,Tracheobronchoscopy through established tracheostomy
+42820,Tonsillectomy/Adenoidectomy,8,"Tonsillectomy and adenoidectomy, younger than age 12"
+42821,Tonsillectomy/Adenoidectomy,8,"Tonsillectomy and adenoidectomy, age 12 or older"
+42825,Tonsillectomy/Adenoidectomy,8,"Tonsillectomy, younger than age 12"
+42826,Tonsillectomy/Adenoidectomy,8,"Tonsillectomy, age 12 or older"
+42830,Tonsillectomy/Adenoidectomy,8,"Adenoidectomy, younger than age 12"
+42831,Tonsillectomy/Adenoidectomy,8,"Adenoidectomy, age 12 or older"
+42960,Post-Tonsillectomy Hemorrhage Control,9,"Control of oropharyngeal hemorrhage, post-tonsillectomy, simple"
+69421,Myringotomy/Tympanostomy,10,"Myringotomy with aspiration and/or eustachian tube inflation, general anesthesia"
+69424,Myringotomy/Tympanostomy,10,"Ventilating tube removal, general anesthesia"
+69436,Myringotomy/Tympanostomy,10,"Tympanostomy with insertion of ventilating tube, general anesthesia"
+69610,Myringoplasty,11,"Tympanic membrane repair (myringoplasty), drumhead and donor site"
+69620,Tympanoplasty/Mastoidectomy,12,Myringoplasty
+69631,Tympanoplasty/Mastoidectomy,12,Tympanoplasty without mastoidectomy

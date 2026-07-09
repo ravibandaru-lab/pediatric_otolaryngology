@@ -1,0 +1,4 @@
+Tables created from the Medicare Part B Fee-For-Service National Summary Data
+from 2000-2024. Contains all HCPCS codes nationwide; the analysis notebooks
+filter to the pediatric ENT codes of interest. Files are identical to the
+national summary files used in the companion rhinology analysis.

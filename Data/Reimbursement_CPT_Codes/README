@@ -1,0 +1,18 @@
+Per-year, per-locality Medicare Physician Fee Schedule (PFS) data for the 25
+pediatric otolaryngology CPT codes analyzed in this study (2000-2025). This is
+not inflation adjusted.
+
+Provenance (see ../../DATA_METHODS.md for full detail):
+  - 2000 and 2025: taken directly from the study datasheet
+    ("2025 Inflation Adjusted.xlsx"), which was extracted from the public CMS
+    PFS look-up data.
+  - 2003-2024: reconstructed from the public CMS "PFS Relative Value Files"
+    annual bundles (PPRRVU + GPCI + conversion factor). Facility Price per
+    locality = ConvFactor x (WorkRVU x GPCI_work + FacilityPE_RVU x GPCI_pe
+    + MP_RVU x GPCI_mp). This exactly reproduces the CMS-published facility
+    price (validated to <0.02% against the 2025 datasheet and to <0.2% against
+    an independent per-locality reference for most years).
+  - 2001-2002: the CMS RVU bundles for these two years are no longer available
+    for download, so these years are interpolated (RVUs interpolated between
+    2000 and 2003; published conversion factors 38.2581 and 36.1992 applied to
+    the 2000 locality/GPCI structure).
