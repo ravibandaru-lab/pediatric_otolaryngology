@@ -2,12 +2,15 @@
 
 ### Contents
 
-|     Main Figures     |     Supplementary Figures     |   Main Tables   |
+|     Main Figures     |     Supplementary Figures     |   Supplementary Tables   |
 |:--------------------:|:-----------------------------:|:------------------------:|
-| [F1](./Main_Figures/F1) | [SF1](./Supplementary_Figures/SF1)   | [T1](./Supplementary_Tables/ST1) |
-| [F2](./Main_Figures/F2) |  [SF2](./Supplementary_Figures/SF2)  | [T2](./Supplementary_Tables/ST2) |
+| [F1](./Main_Figures/F1) | [SF1](./Supplementary_Figures/SF1)   | [ST1](./Supplementary_Tables/ST1) |
+| [F2](./Main_Figures/F2) |  [SF2](./Supplementary_Figures/SF2)  | [ST2](./Supplementary_Tables/ST2) |
 | [F3](./Main_Figures/F3) |    | |
 | [F4](./Main_Figures/F4) |    |  |
+
+### Citation
+De Ravin E, Bandaru R, Estephan LE, Aaronson NL (2026). *Declining Reimbursement for Pediatric Otolaryngology Procedures: A 25-Year Medicare Analysis*. **[Journal]**. ![DOI](https://img.shields.io/badge/DOI-TBD-DDC7A6?style=flat-square)
 
 ### Contact
 

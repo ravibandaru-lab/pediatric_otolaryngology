@@ -1,4 +1,11 @@
 Tables created from the Medicare Part B Fee-For-Service National Summary Data
-from 2000-2024. Contains all HCPCS codes nationwide; the analysis notebooks
-filter to the pediatric ENT codes of interest. Files are identical to the
-national summary files used in the companion rhinology analysis.
+from 2000-2024. Coverage differs by era: the 2009-2024 files contain all HCPCS
+codes nationwide, while the 2000-2008 files (compiled for the companion
+rhinology project) cover only HCPCS 30000-32999. Seventeen of the 25 pediatric
+ENT codes fall outside that range, so eight procedure groups (nasal fracture
+repair, neck abscess drainage, frenulectomy, tonsillectomy/adenoidectomy,
+post-tonsillectomy hemorrhage control, and the otologic groups) plus
+esophageal foreign-body code 43215 enter the series only in 2009. The airway
+codes (31xxx: intubation, direct laryngoscopy/bronchoscopy, tracheostomy,
+bronchial foreign-body removal) are complete for all 25 years. The analysis
+notebooks filter to the pediatric ENT codes of interest.
