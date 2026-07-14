@@ -72,16 +72,15 @@ in the same PPRRVU/GPCI bundles):
 ## Volume & reimbursement (F3/F4)
 
 `Data/Medicare_Part_B_NSD/` (2000–2024) are the CMS Part B Fee-For-Service
-National Summary Data files, unchanged from the companion project. The
-2009–2024 files contain all HCPCS codes; the 2000–2008 files were compiled for
-the rhinology study and cover only HCPCS 30000–32999. Seventeen of the 25
-pediatric codes (the facial, oral, pharyngeal, esophageal, and otologic codes)
-are therefore absent before 2009 — only the airway groups (intubation, direct
-laryngoscopy/bronchoscopy, tracheostomy) and bronchial foreign-body code 31630
-have complete 25-year volume series. Roughly 37,000 services/year of
-non-airway volume enters the series in 2009, so totals that span that boundary
-mix compositions; like-for-like comparisons against 2000 should be restricted
-to the airway codes. The notebooks filter to the 25 pediatric codes.
+National Summary Data files (formerly BESS), shared with the companion
+rhinology project. The 2009–2024 files are the modern CMS releases and contain
+all HCPCS codes. The 2000–2008 files were assembled from the per-code-range
+CSVs on the original CMS BESS annual CDs (retrieved from archived copies of
+the CMS download pages) and cover the full surgery section, HCPCS 10040–69990;
+all 25 pediatric codes are present in every year. One gap in the source data:
+CPT 42830 has no row in CMS's 2021 file, so the tonsillectomy/adenoidectomy
+group slightly undercounts that year. The notebooks filter to the 25 pediatric
+codes.
 
 ## Headline numbers reproduced
 
